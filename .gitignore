@@ -1,0 +1,9 @@
+# emu8086 build output
+*.com
+*.com~
+*.exe
+*.exe~
+*.symbol
+*.debug
+*.list
+report.txt
