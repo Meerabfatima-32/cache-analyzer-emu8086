@@ -1,5 +1,5 @@
 ;==============================================================
-; File   : direct.asm     Owner: MEMBER 2
+; File   : direct.asm     Owner: MEMBER 1
 ; Purpose: direct-mapped cache. Each block has exactly ONE
 ;          possible line: line = block number MOD lines.
 ;==============================================================

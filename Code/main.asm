@@ -1,6 +1,6 @@
 ;==============================================================
 ; DIRECT-MAPPED AND SET-ASSOCIATIVE CACHE ANALYZER  (emu8086)
-; File   : main.asm       Owner: MEMBER 2
+; File   : main.asm       Owner: MEMBER 1
 ; Purpose: menu and integration. OPEN THIS FILE in emu8086.
 ;          The other files must stay in the same folder.
 ;

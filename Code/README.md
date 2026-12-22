@@ -17,9 +17,9 @@ Option 6 of the trace menu reads `trace.txt`, and Save report writes
 ## Files
 | File | Owner | Contents |
 |---|---|---|
-| main.asm | Member 2 | Menu, integration, step-by-step table |
-| input.asm | Member 1 | Settings, trace loading, address decoding, screen/keyboard |
-| direct.asm | Member 2 | Direct-mapped cache |
+| main.asm | Member 1 | Menu, integration, step-by-step table |
+| input.asm | Member 2 | Settings, trace loading, address decoding, screen/keyboard |
+| direct.asm | Member 1 | Direct-mapped cache |
 | setassoc.asm | Member 3 | Set-associative cache, LRU and FIFO |
 | stats.asm | Member 4 | Counters, hit rate, AMAT, comparison, timing, report |
 | data.inc | All | Shared variables and messages |
