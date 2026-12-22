@@ -55,7 +55,10 @@ reportMode  db 0
 reportLen   dw 0
 
 ; --- built-in tests: length, then addresses ---
-testTable   dw offset testSeq, offset testConf, offset testThrash, offset testPolicy
+testTable   dw offset testSeq
+            dw offset testConf
+            dw offset testThrash
+            dw offset testPolicy
 testSeq     dw 16, 00h,04h,08h,0Ch,10h,14h,18h,1Ch
             dw 20h,24h,28h,2Ch,30h,34h,38h,3Ch
 testConf    dw 8, 000h,080h,000h,080h,000h,080h,000h,080h
@@ -122,7 +125,10 @@ msgSaTitle    db 13,10,'SET-ASSOCIATIVE CACHE',13,10
               db ' Set  Way  Valid  Tag   Last used    Loaded',13,10,'$'
 
 msgCmpTitle   db 13,10,'                      Direct   Set-assoc',13,10,'$'
-cmpLabels     dw offset msgAcc, offset msgHits, offset msgMisses, offset msgRepl
+cmpLabels     dw offset msgAcc
+              dw offset msgHits
+              dw offset msgMisses
+              dw offset msgRepl
 msgAcc        db 'Accesses        $'
 msgHits       db 'Hits            $'
 msgMisses     db 'Misses          $'
